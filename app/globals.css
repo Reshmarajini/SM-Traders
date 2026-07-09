@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #C9A84C;
+  --color-gold-light: #F5C842;
+  --color-gold-dark: #A07C2F;
+  --color-green-dark: #1A3C2E;
+  --color-green-mid: #2D5A3D;
+  --color-green-light: #3D7A52;
+  --color-charcoal: #1C1C1E;
+  --color-charcoal-mid: #2C2C2E;
+  --color-charcoal-light: #3A3A3C;
+  --color-cream: #FAF8F2;
+  --font-sans: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  body {
+    background: #FAF8F2;
+    color: #1C1C1E;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: #C9A84C;
+    color: #ffffff;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f1f1f1;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #C9A84C;
+    border-radius: 3px;
+  }
+}
+
+@layer utilities {
+  .text-gradient-gold {
+    background: linear-gradient(135deg, #F5C842 0%, #C9A84C 50%, #A07C2F 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-green {
+    background: linear-gradient(135deg, #3D7A52 0%, #2D5A3D 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-gold-gradient {
+    background: linear-gradient(135deg, #F5C842 0%, #C9A84C 100%);
+  }
+
+  .bg-green-gradient {
+    background: linear-gradient(135deg, #2D5A3D 0%, #1A3C2E 100%);
+  }
+
+  .glass-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(201, 168, 76, 0.15);
+  }
+
+  .glass-dark {
+    background: rgba(28, 28, 30, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(201, 168, 76, 0.2);
+  }
+
+  .shadow-gold {
+    box-shadow: 0 4px 32px rgba(201, 168, 76, 0.18);
+  }
+
+  .shadow-gold-lg {
+    box-shadow: 0 8px 48px rgba(201, 168, 76, 0.28);
+  }
+
+  .border-gold {
+    border-color: #C9A84C;
+  }
+
+  .hero-pattern {
+    background-image: 
+      radial-gradient(ellipse at 20% 50%, rgba(201, 168, 76, 0.08) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 20%, rgba(45, 90, 61, 0.12) 0%, transparent 50%),
+      radial-gradient(ellipse at 50% 80%, rgba(201, 168, 76, 0.06) 0%, transparent 40%);
+  }
+
+  .section-pattern {
+    background-image: radial-gradient(circle at 1px 1px, rgba(201, 168, 76, 0.08) 1px, transparent 0);
+    background-size: 32px 32px;
+  }
+}
+
